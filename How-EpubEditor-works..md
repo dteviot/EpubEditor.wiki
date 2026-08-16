@@ -1,4 +1,5 @@
 An epub is a zip file, containing a bunch of HTML files.
+
 What EpubEditor does is,
 
 1. Open the epub,
